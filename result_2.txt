@@ -1,0 +1,26 @@
+BALANCE Lansere
+    Lansere 70194828
+>>>
+DEPOSIT Anna 1000
+    Anna 1000
+>>>
+WITHDRAW Boris 150
+    Boris -150
+>>>
+TRANSFER Anna Boris 100
+    Anna 900
+    Boris -50
+>>>
+INCOME 5
+    Lansere 73704569
+    Anna 945
+    Boris -50
+>>>
+BALANCE
+    Lansere 73704569
+    Anna 945
+    Boris -50
+>>>
+BALANCE Unknown
+    NO CLIENT
+>>>
